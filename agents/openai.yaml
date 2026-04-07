@@ -1,0 +1,4 @@
+interface:
+  display_name: "雷雨式IP文案"
+  short_description: "把真实业务现场提炼成小红书和短视频IP内容工作流程"
+  default_prompt: "按雷雨式真实现场逻辑，帮我把这个业务案例做成小红书内容："
